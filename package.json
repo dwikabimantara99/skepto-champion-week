@@ -1,0 +1,16 @@
+{
+  "name": "skepto-champion-week",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous US equities leveraged ETF trading bot for predicted-stocks-week-01 on predicted.gg (Node 22 stdlib-only).",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "sandbox": "node main.ts",
+    "tick": "node src/tick.ts",
+    "bind": "node src/bind.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}
